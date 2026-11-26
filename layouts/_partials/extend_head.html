@@ -1,0 +1,14 @@
+{{- with site.Params.monetization.adsenseClient }}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+{{- end }}
+{{- if and .IsPage (eq .Section "posts") }}
+<meta name="news_keywords" content="{{ delimit (.Params.tags | default slice) ", " }}">
+{{- /* Optional schema.org Review: only when front matter has `review.item` and `review.rating` (real, editorial rating) */ -}}
+{{- with .Params.review }}
+{{- if and .item .rating }}
+<script type="application/ld+json">
+{{ $r := dict "@context" "https://schema.org" "@type" "Review" "name" $.Title "itemReviewed" (dict "@type" "SoftwareApplication" "name" .item "applicationCategory" "BusinessApplication" "operatingSystem" "Web") "reviewRating" (dict "@type" "Rating" "ratingValue" .rating "bestRating" 5 "worstRating" 1) "author" (dict "@type" "Organization" "name" site.Title) "datePublished" ($.Date.Format "2006-01-02") "reviewBody" $.Description }}{{ $r | jsonify | safeJS }}
+</script>
+{{- end }}
+{{- end }}
+{{- end }}

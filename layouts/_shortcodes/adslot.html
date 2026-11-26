@@ -1,0 +1,7 @@
+{{- /* In-article ad slot: {{< adslot >}}. Renders AdSense when configured, a dashed box only if showAdPlaceholders=true, otherwise nothing. */ -}}
+{{- $m := site.Params.monetization | default dict -}}
+{{- if and ($m.adsenseClient | default "") ($m.adsenseSlotInArticle | default "") -}}
+<div class="mz-ad"><ins class="adsbygoogle" style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="{{ $m.adsenseClient }}" data-ad-slot="{{ $m.adsenseSlotInArticle }}"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+{{- else if $m.showAdPlaceholders -}}
+<div class="mz-ad mz-ad-placeholder">Ad slot (in-article)</div>
+{{- end -}}

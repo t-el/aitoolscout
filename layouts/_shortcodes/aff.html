@@ -1,0 +1,12 @@
+{{- /*
+  Affiliate link.  {{< aff "slug" >}}Link text{{< /aff >}}   or   {{< aff "slug" "Link text" >}}
+  URL comes from data/affiliates.json (put your affiliate link there; until then it is the tool's own site).
+  Unknown slug -> plain text, no link.
+*/ -}}
+{{- $slug := .Get 0 -}}
+{{- $label := .Get 1 | default (trim .Inner " \n") -}}
+{{- $tool := index hugo.Data.affiliates $slug -}}
+{{- if and $tool $tool.url -}}
+{{- if not $label }}{{ $label = $tool.name }}{{ end -}}
+<a href="{{ $tool.url }}" rel="sponsored nofollow noopener" target="_blank">{{ $label }}</a>
+{{- else -}}{{ $label }}{{- end -}}
