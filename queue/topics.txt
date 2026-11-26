@@ -1,0 +1,112 @@
+# Pending topics. One per line: slug | type | title | category | tags (comma-sep) | tool slugs from data/affiliates.json (comma-sep, may be empty)
+# types: best (Best Of) | vs (Comparisons) | review (Reviews) | alt (Alternatives). Do not edit by hand while publishing: use scripts/topics.py.
+best-ai-writing-tools-for-marketers | best | Best AI Writing Tools for Marketers | Best Of | ai writing,marketing | jasper,copyai,writesonic
+best-ai-tools-for-small-business-owners | best | Best AI Tools for Small Business Owners | Best Of | small business,productivity | chatgpt,zapier,canva
+best-ai-transcription-tools-for-podcasters | best | Best AI Transcription Tools for Podcasters | Best Of | transcription,podcasting | descript,otter
+best-ai-video-editing-tools-for-youtubers | best | Best AI Video Editing Tools for YouTubers | Best Of | video,youtube | descript,runway
+best-ai-image-generators-for-designers | best | Best AI Image Generators for Designers | Best Of | image generation,design | midjourney,canva
+best-ai-tools-for-students | best | Best AI Tools for Students | Best Of | students,productivity | chatgpt,grammarly,notion-ai
+best-ai-coding-assistants-for-developers | best | Best AI Coding Assistants for Developers | Best Of | coding,developers | cursor,github-copilot
+best-ai-tools-for-seo | best | Best AI Tools for SEO | Best Of | seo,content | surfer,semrush
+best-ai-presentation-makers | best | Best AI Presentation Makers | Best Of | presentations | gamma,canva
+best-ai-voice-generators-for-content-creators | best | Best AI Voice Generators for Content Creators | Best Of | voice,text to speech | elevenlabs,descript
+best-ai-avatar-video-generators-for-training-videos | best | Best AI Avatar Video Generators for Training Videos | Best Of | video,avatars | synthesia,heygen
+best-ai-automation-tools-for-non-technical-teams | best | Best AI Automation Tools for Non-Technical Teams | Best Of | automation,no-code | zapier,make
+best-ai-research-assistants | best | Best AI Research Assistants | Best Of | research | perplexity,chatgpt,claude
+best-ai-chatbots-for-customer-support | best | Best AI Chatbots for Customer Support | Best Of | customer support,chatbots | 
+best-ai-tools-for-freelancers | best | Best AI Tools for Freelancers | Best Of | freelancing,productivity | chatgpt,canva,grammarly
+best-ai-email-assistants-for-busy-professionals | best | Best AI Email Assistants for Busy Professionals | Best Of | email,productivity | grammarly
+best-ai-tools-for-social-media-managers | best | Best AI Tools for Social Media Managers | Best Of | social media,marketing | canva,jasper
+best-ai-tools-for-e-commerce-product-descriptions | best | Best AI Tools for E-commerce Product Descriptions | Best Of | ecommerce,ai writing | writesonic,jasper
+best-ai-lead-generation-tools-for-sales-teams | best | Best AI Lead Generation Tools for Sales Teams | Best Of | sales,lead generation | clay
+best-ai-note-taking-apps | best | Best AI Note-Taking Apps | Best Of | note taking,productivity | notion-ai
+best-ai-grammar-checkers | best | Best AI Grammar Checkers | Best Of | writing,grammar | grammarly
+best-ai-tools-for-data-analysis | best | Best AI Tools for Data Analysis | Best Of | data analysis | chatgpt,claude
+best-ai-tools-for-real-estate-agents | best | Best AI Tools for Real Estate Agents | Best Of | real estate | 
+best-ai-tools-for-teachers | best | Best AI Tools for Teachers | Best Of | education,teachers | chatgpt,canva
+best-ai-logo-makers | best | Best AI Logo Makers | Best Of | design,branding | canva
+best-ai-tools-for-podcast-production | best | Best AI Tools for Podcast Production | Best Of | podcasting,audio | descript,elevenlabs
+best-ai-tools-for-recruiters-and-hr | best | Best AI Tools for Recruiters and HR | Best Of | hr,recruiting | 
+best-free-ai-tools-worth-using | best | Best Free AI Tools Worth Using | Best Of | free tools,productivity | chatgpt,claude,gemini
+best-ai-tools-for-content-repurposing | best | Best AI Tools for Content Repurposing | Best Of | content marketing,video | descript,gamma
+best-ai-tools-for-project-managers | best | Best AI Tools for Project Managers | Best Of | project management,productivity | notion-ai
+best-ai-translation-and-dubbing-tools | best | Best AI Translation and Dubbing Tools | Best Of | translation,video | elevenlabs,heygen
+best-ai-tools-for-accountants-and-bookkeepers | best | Best AI Tools for Accountants and Bookkeepers | Best Of | finance,accounting | 
+best-ai-tools-for-lawyers-and-legal-teams | best | Best AI Tools for Lawyers and Legal Teams | Best Of | legal | 
+best-ai-website-builders | best | Best AI Website Builders | Best Of | website,no-code | 
+best-ai-tools-for-newsletter-writers | best | Best AI Tools for Newsletter Writers | Best Of | newsletters,ai writing | claude,grammarly
+best-ai-tools-for-keyword-research | best | Best AI Tools for Keyword Research | Best Of | seo,keywords | semrush,surfer
+best-ai-tools-for-ad-copywriting | best | Best AI Tools for Ad Copywriting | Best Of | advertising,copywriting | copyai,jasper
+best-ai-tools-for-remote-teams | best | Best AI Tools for Remote Teams | Best Of | remote work,collaboration | notion-ai,fathom
+chatgpt-vs-gemini-which-should-you-use | vs | ChatGPT vs Gemini: Which Should You Use | Comparisons | comparison,chatgpt,gemini | chatgpt,gemini
+claude-vs-gemini-which-is-better-for-writing-and-research | vs | Claude vs Gemini: Which Is Better for Writing and Research | Comparisons | comparison,claude,gemini | claude,gemini
+perplexity-vs-chatgpt-for-research | vs | Perplexity vs ChatGPT for Research | Comparisons | comparison,perplexity,chatgpt | perplexity,chatgpt
+jasper-vs-copy-ai-which-ai-writing-tool-wins | vs | Jasper vs Copy.ai: Which AI Writing Tool Wins | Comparisons | comparison,jasper,copyai | jasper,copyai
+jasper-vs-writesonic-features-pricing-and-fit | vs | Jasper vs Writesonic: Features, Pricing and Fit | Comparisons | comparison,jasper,writesonic | jasper,writesonic
+copy-ai-vs-writesonic-for-marketing-copy | vs | Copy.ai vs Writesonic for Marketing Copy | Comparisons | comparison,copyai,writesonic | copyai,writesonic
+otter-ai-vs-fireflies-ai-meeting-notes-compared | vs | Otter.ai vs Fireflies.ai: Meeting Notes Compared | Comparisons | comparison,otter,fireflies | otter,fireflies
+fireflies-ai-vs-fathom-which-note-taker-fits-your-team | vs | Fireflies.ai vs Fathom: Which Note Taker Fits Your Team | Comparisons | comparison,fireflies,fathom | fireflies,fathom
+otter-ai-vs-fathom-for-sales-calls | vs | Otter.ai vs Fathom for Sales Calls | Comparisons | comparison,otter,fathom | otter,fathom
+midjourney-vs-canva-ai-image-generation-compared | vs | Midjourney vs Canva AI: Image Generation Compared | Comparisons | comparison,midjourney,canva | midjourney,canva
+synthesia-vs-heygen-ai-video-avatars-compared | vs | Synthesia vs HeyGen: AI Video Avatars Compared | Comparisons | comparison,synthesia,heygen | synthesia,heygen
+descript-vs-runway-which-ai-video-editor-is-right-for-you | vs | Descript vs Runway: Which AI Video Editor Is Right for You | Comparisons | comparison,descript,runway | descript,runway
+cursor-vs-github-copilot-ai-coding-assistants-compared | vs | Cursor vs GitHub Copilot: AI Coding Assistants Compared | Comparisons | comparison,cursor,github-copilot | cursor,github-copilot
+zapier-vs-make-which-automation-platform-is-better | vs | Zapier vs Make: Which Automation Platform Is Better | Comparisons | comparison,zapier,make | zapier,make
+surfer-seo-vs-semrush-which-is-worth-paying-for | vs | Surfer SEO vs Semrush: Which Is Worth Paying For | Comparisons | comparison,surfer,semrush | surfer,semrush
+gamma-vs-tome-ai-presentation-tools-compared | vs | Gamma vs Tome: AI Presentation Tools Compared | Comparisons | comparison,gamma,tome | gamma,tome
+notion-ai-vs-chatgpt-for-note-taking | vs | Notion AI vs ChatGPT for Note Taking | Comparisons | comparison,notion-ai,chatgpt | notion-ai,chatgpt
+grammarly-vs-chatgpt-for-editing-your-writing | vs | Grammarly vs ChatGPT for Editing Your Writing | Comparisons | comparison,grammarly,chatgpt | grammarly,chatgpt
+elevenlabs-vs-descript-overdub-for-ai-voices | vs | ElevenLabs vs Descript Overdub for AI Voices | Comparisons | comparison,elevenlabs,descript | elevenlabs,descript
+canva-vs-midjourney-for-social-media-graphics | vs | Canva vs Midjourney for Social Media Graphics | Comparisons | comparison,canva,midjourney | canva,midjourney
+chatgpt-vs-perplexity-vs-claude-which-should-you-pay-for | vs | ChatGPT vs Perplexity vs Claude: Which Should You Pay For | Comparisons | comparison,chatgpt,perplexity | chatgpt,perplexity,claude
+gemini-vs-perplexity-for-everyday-search | vs | Gemini vs Perplexity for Everyday Search | Comparisons | comparison,gemini,perplexity | gemini,perplexity
+make-vs-zapier-for-ai-workflows-on-a-budget | vs | Make vs Zapier for AI Workflows on a Budget | Comparisons | comparison,make,zapier | make,zapier
+jasper-vs-chatgpt-for-content-marketing | vs | Jasper vs ChatGPT for Content Marketing | Comparisons | comparison,jasper,chatgpt | jasper,chatgpt
+writesonic-vs-chatgpt-for-blog-posts | vs | Writesonic vs ChatGPT for Blog Posts | Comparisons | comparison,writesonic,chatgpt | writesonic,chatgpt
+claude-vs-chatgpt-for-coding | vs | Claude vs ChatGPT for Coding | Comparisons | comparison,claude,chatgpt | claude,chatgpt
+semrush-vs-surfer-ai-content-optimization-compared | vs | Semrush vs Surfer: AI Content Optimization Compared | Comparisons | comparison,semrush,surfer | semrush,surfer
+runway-vs-synthesia-generative-video-vs-avatar-video | vs | Runway vs Synthesia: Generative Video vs Avatar Video | Comparisons | comparison,runway,synthesia | runway,synthesia
+grammarly-vs-notion-ai-for-writers | vs | Grammarly vs Notion AI for Writers | Comparisons | comparison,grammarly,notion-ai | grammarly,notion-ai
+chatgpt-review | review | ChatGPT Review | Reviews | review,chatgpt | chatgpt
+claude-review | review | Claude Review | Reviews | review,claude | claude
+gemini-review | review | Gemini Review | Reviews | review,gemini | gemini
+perplexity-review | review | Perplexity Review | Reviews | review,perplexity | perplexity
+jasper-review | review | Jasper Review | Reviews | review,jasper | jasper
+copy-ai-review | review | Copy.ai Review | Reviews | review,copyai | copyai
+writesonic-review | review | Writesonic Review | Reviews | review,writesonic | writesonic
+grammarly-review | review | Grammarly Review | Reviews | review,grammarly | grammarly
+notion-ai-review | review | Notion AI Review | Reviews | review,notion-ai | notion-ai
+otter-ai-review | review | Otter.ai Review | Reviews | review,otter | otter
+fireflies-ai-review | review | Fireflies.ai Review | Reviews | review,fireflies | fireflies
+fathom-review | review | Fathom Review | Reviews | review,fathom | fathom
+canva-magic-studio-review | review | Canva Magic Studio Review | Reviews | review,canva | canva
+midjourney-review | review | Midjourney Review | Reviews | review,midjourney | midjourney
+runway-review | review | Runway Review | Reviews | review,runway | runway
+descript-review | review | Descript Review | Reviews | review,descript | descript
+elevenlabs-review | review | ElevenLabs Review | Reviews | review,elevenlabs | elevenlabs
+synthesia-review | review | Synthesia Review | Reviews | review,synthesia | synthesia
+heygen-review | review | HeyGen Review | Reviews | review,heygen | heygen
+cursor-editor-review | review | Cursor Editor Review | Reviews | review,cursor | cursor
+github-copilot-review | review | GitHub Copilot Review | Reviews | review,github-copilot | github-copilot
+zapier-review | review | Zapier Review | Reviews | review,zapier | zapier
+make-review | review | Make Review | Reviews | review,make | make
+surfer-seo-review | review | Surfer SEO Review | Reviews | review,surfer | surfer
+semrush-review | review | Semrush Review | Reviews | review,semrush | semrush
+clay-review | review | Clay Review | Reviews | review,clay | clay
+gamma-review | review | Gamma Review | Reviews | review,gamma | gamma
+chatgpt-alternatives | alt | ChatGPT Alternatives | Alternatives | alternatives,chatgpt | chatgpt
+jasper-alternatives | alt | Jasper Alternatives | Alternatives | alternatives,jasper | jasper
+copy-ai-alternatives | alt | Copy.ai Alternatives | Alternatives | alternatives,copyai | copyai
+grammarly-alternatives | alt | Grammarly Alternatives | Alternatives | alternatives,grammarly | grammarly
+otter-ai-alternatives | alt | Otter.ai Alternatives | Alternatives | alternatives,otter | otter
+fireflies-ai-alternatives | alt | Fireflies.ai Alternatives | Alternatives | alternatives,fireflies | fireflies
+midjourney-alternatives | alt | Midjourney Alternatives | Alternatives | alternatives,midjourney | midjourney
+synthesia-alternatives | alt | Synthesia Alternatives | Alternatives | alternatives,synthesia | synthesia
+zapier-alternatives | alt | Zapier Alternatives | Alternatives | alternatives,zapier | zapier
+semrush-alternatives | alt | Semrush Alternatives | Alternatives | alternatives,semrush | semrush
+canva-alternatives | alt | Canva Alternatives | Alternatives | alternatives,canva | canva
+descript-alternatives | alt | Descript Alternatives | Alternatives | alternatives,descript | descript
+elevenlabs-alternatives | alt | ElevenLabs Alternatives | Alternatives | alternatives,elevenlabs | elevenlabs
+notion-ai-alternatives | alt | Notion AI Alternatives | Alternatives | alternatives,notion-ai | notion-ai
+github-copilot-alternatives | alt | GitHub Copilot Alternatives | Alternatives | alternatives,github-copilot | github-copilot
+perplexity-alternatives | alt | Perplexity Alternatives | Alternatives | alternatives,perplexity | perplexity
