@@ -1,0 +1,142 @@
+{
+  "chatgpt": {
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com",
+    "is_affiliate_link": false
+  },
+  "claude": {
+    "name": "Claude",
+    "url": "https://claude.ai",
+    "is_affiliate_link": false
+  },
+  "gemini": {
+    "name": "Gemini",
+    "url": "https://gemini.google.com",
+    "is_affiliate_link": false
+  },
+  "perplexity": {
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "is_affiliate_link": false
+  },
+  "jasper": {
+    "name": "Jasper",
+    "url": "https://www.jasper.ai",
+    "is_affiliate_link": false
+  },
+  "copyai": {
+    "name": "Copy.ai",
+    "url": "https://www.copy.ai",
+    "is_affiliate_link": false
+  },
+  "writesonic": {
+    "name": "Writesonic",
+    "url": "https://writesonic.com",
+    "is_affiliate_link": false
+  },
+  "grammarly": {
+    "name": "Grammarly",
+    "url": "https://www.grammarly.com",
+    "is_affiliate_link": false
+  },
+  "notion-ai": {
+    "name": "Notion AI",
+    "url": "https://www.notion.com/product/ai",
+    "is_affiliate_link": false
+  },
+  "otter": {
+    "name": "Otter.ai",
+    "url": "https://otter.ai",
+    "is_affiliate_link": false
+  },
+  "fireflies": {
+    "name": "Fireflies.ai",
+    "url": "https://fireflies.ai",
+    "is_affiliate_link": false
+  },
+  "fathom": {
+    "name": "Fathom",
+    "url": "https://fathom.video",
+    "is_affiliate_link": false
+  },
+  "canva": {
+    "name": "Canva",
+    "url": "https://www.canva.com",
+    "is_affiliate_link": false
+  },
+  "midjourney": {
+    "name": "Midjourney",
+    "url": "https://www.midjourney.com",
+    "is_affiliate_link": false
+  },
+  "runway": {
+    "name": "Runway",
+    "url": "https://runwayml.com",
+    "is_affiliate_link": false
+  },
+  "descript": {
+    "name": "Descript",
+    "url": "https://www.descript.com",
+    "is_affiliate_link": false
+  },
+  "elevenlabs": {
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "is_affiliate_link": false
+  },
+  "synthesia": {
+    "name": "Synthesia",
+    "url": "https://www.synthesia.io",
+    "is_affiliate_link": false
+  },
+  "heygen": {
+    "name": "HeyGen",
+    "url": "https://www.heygen.com",
+    "is_affiliate_link": false
+  },
+  "cursor": {
+    "name": "Cursor",
+    "url": "https://cursor.com",
+    "is_affiliate_link": false
+  },
+  "github-copilot": {
+    "name": "GitHub Copilot",
+    "url": "https://github.com/features/copilot",
+    "is_affiliate_link": false
+  },
+  "zapier": {
+    "name": "Zapier",
+    "url": "https://zapier.com",
+    "is_affiliate_link": false
+  },
+  "make": {
+    "name": "Make",
+    "url": "https://www.make.com",
+    "is_affiliate_link": false
+  },
+  "surfer": {
+    "name": "Surfer SEO",
+    "url": "https://surferseo.com",
+    "is_affiliate_link": false
+  },
+  "semrush": {
+    "name": "Semrush",
+    "url": "https://www.semrush.com",
+    "is_affiliate_link": false
+  },
+  "clay": {
+    "name": "Clay",
+    "url": "https://www.clay.com",
+    "is_affiliate_link": false
+  },
+  "gamma": {
+    "name": "Gamma",
+    "url": "https://gamma.app",
+    "is_affiliate_link": false
+  },
+  "tome": {
+    "name": "Tome",
+    "url": "https://tome.app",
+    "is_affiliate_link": false
+  }
+}
