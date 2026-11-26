@@ -1,0 +1,129 @@
+# AI Tool Scout - Hugo config (PaperMod theme, fetched pinned at build time).
+# baseURL is overridden in CI by actions/configure-pages output.
+baseURL = "https://t-el.github.io/aitoolscout/"
+title = "AI Tool Scout"
+theme = "PaperMod"
+locale = "en-US"
+defaultContentLanguage = "en"
+timeZone = "UTC"
+enableRobotsTXT = true
+enableGitInfo = false
+buildDrafts = false
+buildFuture = false
+ignoreLogs = ["warning-goldmark-raw-html"]
+summaryLength = 40
+copyright = "© AI Tool Scout"
+
+[pagination]
+  pagerSize = 12
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[permalinks]
+  [permalinks.page]
+    posts = "/:slug/"
+
+[sitemap]
+  changeFreq = "weekly"
+  priority = 0.6
+  filename = "sitemap.xml"
+
+[services]
+  [services.rss]
+    limit = 50
+  [services.googleAnalytics]
+    ID = ""
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.highlight]
+    noClasses = false
+
+[params]
+  env = "production"
+  description = "Independent reviews, comparisons and alternatives for AI tools and software, written for people who are about to choose one."
+  keywords = ["AI tools", "AI software reviews", "best AI tools", "AI tool comparison", "AI alternatives"]
+  author = "AI Tool Scout Editorial"
+  DateFormat = "January 2, 2006"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShareButtons = ["x", "linkedin", "reddit", "whatsapp"]
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = false
+  ShowToc = true
+  TocOpen = false
+  ShowRssButtonInSectionTermList = true
+  mainSections = ["posts"]
+  # images = ["images/og-default.png"]   # add a 1200x630 png in static/images/ then uncomment
+
+  [params.homeInfoParams]
+    Title = "Find the right AI tool, faster"
+    Content = "Practical comparisons, honest pros and cons, and clear alternatives for the AI tools people actually pay for. Some links are affiliate links; see our [disclosure](affiliate-disclosure/)."
+
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.fuseOpts]
+    keys = ["title", "summary", "content"]
+
+  # Monetization: an empty field hides that block entirely.
+  [params.monetization]
+    adsenseClient = ""            # e.g. "ca-pub-1234567890123456"
+    adsenseSlotInArticle = ""     # AdSense ad unit id for the in-article slot
+    adsenseSlotBottom = ""        # optional second slot, under the article
+    showAdPlaceholders = false    # true = show dashed boxes where ads will go (layout testing only)
+    newsletterAction = ""         # form action URL from Beehiiv/Buttondown/MailerLite
+    newsletterCTA = ""
+
+[menu]
+  [[menu.main]]
+    identifier = "reviews"
+    name = "Reviews"
+    url = "/categories/reviews/"
+    weight = 10
+  [[menu.main]]
+    identifier = "comparisons"
+    name = "Comparisons"
+    url = "/categories/comparisons/"
+    weight = 15
+  [[menu.main]]
+    identifier = "best"
+    name = "Best Of"
+    url = "/categories/best-of/"
+    weight = 20
+  [[menu.main]]
+    identifier = "alternatives"
+    name = "Alternatives"
+    url = "/categories/alternatives/"
+    weight = 25
+  [[menu.main]]
+    identifier = "archives"
+    name = "Archive"
+    url = "/archives/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "Search"
+    url = "/search/"
+    weight = 40
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 50
