@@ -138,5 +138,25 @@
     "name": "Tome",
     "url": "https://tome.app",
     "is_affiliate_link": false
+  },
+  "riverside": {
+    "name": "Riverside",
+    "url": "https://riverside.com",
+    "is_affiliate_link": false
+  },
+  "sonix": {
+    "name": "Sonix",
+    "url": "https://sonix.ai",
+    "is_affiliate_link": false
+  },
+  "rev": {
+    "name": "Rev",
+    "url": "https://www.rev.com",
+    "is_affiliate_link": false
+  },
+  "macwhisper": {
+    "name": "MacWhisper",
+    "url": "https://www.macwhisper.com",
+    "is_affiliate_link": false
   }
 }
