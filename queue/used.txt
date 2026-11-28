@@ -7,3 +7,4 @@ best-ai-tools-for-small-business-owners | 2026-11-27 | content/posts/best-ai-too
 best-ai-transcription-tools-for-podcasters | 2026-11-27 | content/posts/best-ai-transcription-tools-for-podcasters.md
 best-ai-video-editing-tools-for-youtubers | 2026-11-28 | content/posts/best-ai-video-editing-tools-for-youtubers.md
 best-ai-image-generators-for-designers | 2026-11-28 | content/posts/best-ai-image-generators-for-designers.md
+best-ai-tools-for-students | 2026-11-28 | content/posts/best-ai-tools-for-students.md
