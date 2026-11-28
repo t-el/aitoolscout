@@ -178,5 +178,20 @@
     "name": "Adobe Premiere Pro",
     "url": "https://www.adobe.com/products/premiere.html",
     "is_affiliate_link": false
+  },
+  "adobe-firefly": {
+    "name": "Adobe Firefly",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "is_affiliate_link": false
+  },
+  "ideogram": {
+    "name": "Ideogram",
+    "url": "https://ideogram.ai",
+    "is_affiliate_link": false
+  },
+  "recraft": {
+    "name": "Recraft",
+    "url": "https://www.recraft.ai",
+    "is_affiliate_link": false
   }
 }
