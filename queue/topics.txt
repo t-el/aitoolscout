@@ -1,6 +1,5 @@
 # Pending topics. One per line: slug | type | title | category | tags (comma-sep) | tool slugs from data/affiliates.json (comma-sep, may be empty)
 # types: best (Best Of) | vs (Comparisons) | review (Reviews) | alt (Alternatives). Do not edit by hand while publishing: use scripts/topics.py.
-best-ai-video-editing-tools-for-youtubers | best | Best AI Video Editing Tools for YouTubers | Best Of | video,youtube | descript,runway
 best-ai-image-generators-for-designers | best | Best AI Image Generators for Designers | Best Of | image generation,design | midjourney,canva
 best-ai-tools-for-students | best | Best AI Tools for Students | Best Of | students,productivity | chatgpt,grammarly,notion-ai
 best-ai-coding-assistants-for-developers | best | Best AI Coding Assistants for Developers | Best Of | coding,developers | cursor,github-copilot

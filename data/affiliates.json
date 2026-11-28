@@ -158,5 +158,25 @@
     "name": "MacWhisper",
     "url": "https://www.macwhisper.com",
     "is_affiliate_link": false
+  },
+  "gling": {
+    "name": "Gling",
+    "url": "https://www.gling.ai",
+    "is_affiliate_link": false
+  },
+  "opusclip": {
+    "name": "OpusClip",
+    "url": "https://www.opus.pro",
+    "is_affiliate_link": false
+  },
+  "capcut": {
+    "name": "CapCut",
+    "url": "https://www.capcut.com",
+    "is_affiliate_link": false
+  },
+  "premiere-pro": {
+    "name": "Adobe Premiere Pro",
+    "url": "https://www.adobe.com/products/premiere.html",
+    "is_affiliate_link": false
   }
 }
