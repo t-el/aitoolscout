@@ -8,3 +8,4 @@ best-ai-transcription-tools-for-podcasters | 2026-11-27 | content/posts/best-ai-
 best-ai-video-editing-tools-for-youtubers | 2026-11-28 | content/posts/best-ai-video-editing-tools-for-youtubers.md
 best-ai-image-generators-for-designers | 2026-11-28 | content/posts/best-ai-image-generators-for-designers.md
 best-ai-tools-for-students | 2026-11-28 | content/posts/best-ai-tools-for-students.md
+best-ai-coding-assistants-for-developers | 2026-11-29 | content/posts/best-ai-coding-assistants-for-developers.md
