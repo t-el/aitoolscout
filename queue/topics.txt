@@ -1,6 +1,5 @@
 # Pending topics. One per line: slug | type | title | category | tags (comma-sep) | tool slugs from data/affiliates.json (comma-sep, may be empty)
 # types: best (Best Of) | vs (Comparisons) | review (Reviews) | alt (Alternatives). Do not edit by hand while publishing: use scripts/topics.py.
-best-ai-tools-for-seo | best | Best AI Tools for SEO | Best Of | seo,content | surfer,semrush
 best-ai-presentation-makers | best | Best AI Presentation Makers | Best Of | presentations | gamma,canva
 best-ai-voice-generators-for-content-creators | best | Best AI Voice Generators for Content Creators | Best Of | voice,text to speech | elevenlabs,descript
 best-ai-avatar-video-generators-for-training-videos | best | Best AI Avatar Video Generators for Training Videos | Best Of | video,avatars | synthesia,heygen

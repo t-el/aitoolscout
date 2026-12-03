@@ -9,3 +9,4 @@ best-ai-video-editing-tools-for-youtubers | 2026-11-28 | content/posts/best-ai-v
 best-ai-image-generators-for-designers | 2026-11-28 | content/posts/best-ai-image-generators-for-designers.md
 best-ai-tools-for-students | 2026-11-28 | content/posts/best-ai-tools-for-students.md
 best-ai-coding-assistants-for-developers | 2026-11-29 | content/posts/best-ai-coding-assistants-for-developers.md
+best-ai-tools-for-seo | 2026-12-03 | content/posts/best-ai-tools-for-seo.md
